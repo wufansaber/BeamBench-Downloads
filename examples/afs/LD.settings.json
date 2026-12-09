@@ -1,0 +1,28 @@
+{
+  "format": "beambench-afs-wave-settings",
+  "version": 1,
+  "wavelength_nm": 490,
+  "project_name": "AFS · split return pupil · 50 × 50 wafer · 3.360 mm² / 20 µm",
+  "options": {
+    "periods": 8,
+    "periods_v": 3,
+    "samples_per_period": 192,
+    "wavelength_nm": 490,
+    "wafer_mode": "uniform",
+    "field_model": "scalar",
+    "receiver_model": "ideal",
+    "maps": false,
+    "source_model": "ld-gaussian",
+    "ld": {
+      "waist_u_um": 20,
+      "waist_v_um": 7,
+      "tilt_u": 0.08,
+      "tilt_v": 0
+    },
+    "map_height_um": 0,
+    "magnification": 1,
+    "polarization": "unpolarized",
+    "scan_u_mm": 0,
+    "scan_v_mm": 0
+  }
+}
